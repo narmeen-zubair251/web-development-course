@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <!-- https://developer.mozilla.org/en-US/docs/Web/CSS/display -->
+    <style>
+        .box{
+            margin: 0;
+            padding: 0;
+            border: 2px solid pink;
+            /* adjust the block element in inline👇 */
+            display: inline; 
+            /* As they become inline by the above property to p-top and m-top is not applied here👇 */
+            padding: 34px;
+            margin: 32px;
+            /* and if i add width to an inline element it does not work👇 */
+            width: 344px;
+            /* to overcome these issues we can use this👇 */
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <!-- occupies full width (Block Element)-->
+    <div class="box">I am a box</div> 
+
+     <!-- Also occupies full width but we made it inline by the display inline property -->
+    <div class="box">i am also a box</div>
+    <span>i am an inline element</span>
+</body>
+</html>

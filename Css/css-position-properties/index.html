@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Properties</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box{
+            width: 80vw;
+            height: 133px;
+            margin: 10px;
+            padding: 3px;
+            border: 4px solid black;
+        }
+        .box1{
+            background-color: aqua;
+            /* applying z-index  but applying the position relative is mandatory before using z-index */ 
+            /* position: relative;
+            z-index: 10; */
+            /* will adjust according to its positioned ancestor👇 */
+            /* position: absolute;
+            top: 0px;
+            left: 70px; */
+            /* it becomes stuck on top even the user scrolls👇 */
+            /* position: sticky;
+            top: 0px; */
+
+        }
+        .box2{
+            background-color: bisque;
+            /* position: relative ;
+            /* this box will become a layer on box 1 👇 */
+            /* top: -48px;
+            left: 70px; */ 
+            
+            
+        }
+        .box3{
+            background-color: rgb(61, 150, 120);
+            /* it becomes fixed at its position while scrolling also👇 */
+            /* position: fixed;
+            bottom: 0px;
+            left: 25vw; */
+            
+        }
+        .box4{
+            background-color: blueviolet;
+        }
+        .parent{
+            border: 3px solid red;
+            padding: 14px;
+            margin: 10px;
+            /* position: absolute; */
+            
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+</div>
+</body>
+</html>

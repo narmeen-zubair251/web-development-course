@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+nav{
+    margin: 20px;
+    padding: 20px;
+    height: 35px;
+    border: 1px solid rgb(182, 178, 178);
+    background-color: rgb(241, 235, 235);
+    display: flex;
+    align-items: center;
+
+}
+.center{
+    margin-left: 135px;
+}
+.center ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    
+    
+}
+.center ul li {
+     font-family: "Inter", sans-serif;
+     display: flex;
+     align-items: center ;
+     font-size: 14px;
+     font-weight: 500;
+     cursor: pointer;
+}
+.center ul li svg{
+    width: 12px;
+    height: 12px;
+    padding: 5px;
+   
+}
+.right{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 15px;
+}
+.right .button button{
+    
+    padding: 12px 25px;
+    background-color: rgb(244, 199, 36);
+    border: none;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    
+}
+.language{
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    
+}
+.language svg{
+    width: 20px;
+    height: 20px;
+    padding: 8px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.search svg{
+    width: 20px;
+    height: 20px;
+
+
+}

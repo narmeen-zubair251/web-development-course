@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .box {
+      margin: 24px;
+      padding: 20px;
+      border: 2px solid blueviolet;
+      /* box-shadow (syntax) : hoffset voffset blur spread color inset */
+      box-shadow: 5px 5px 15px 5px #419ba188;
+    }
+    .box1 {
+      text-shadow: 3px 4px 4px #55f57d88;
+      margin: 24px;
+      padding: 20px;
+      border: 2px solid black;
+      font-size: medium;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      font-weight: bold;
+    }
+    .box2 {
+      /* outline similar to border but outside the box and does not take space (syntax): width style color */
+      outline: 6px solid rgb(180, 111, 111);
+      /* outline offset : space/gap between border and outilne👇 */
+      /* outline-offset: 20px; */
+      margin: 24px;
+      padding: 20px;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      /* border takes space and remains on its place👇 */
+      border: 2px solid black;
+    }
+  </style>
+  <body>
+    <div class="box">I am a box with box shadow</div>
+    <p class="box1">I am a para with text shadow</p>
+    <p class="box2">i am another para with outline concept</p>
+  </body>
+</html>
